@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pth
+*.csv
+User */
+*.pkl
